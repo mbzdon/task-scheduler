@@ -1,0 +1,18 @@
+plugins {
+    id 'task-scheduler.java-conventions'
+    alias(libs.plugins.spring.boot)
+}
+
+description = 'Przykładowa aplikacja korzystająca z biblioteki.'
+
+dependencies {
+    implementation platform(libs.spring.boot.bom)
+    implementation project(':task-scheduler-spring-boot-starter')
+    implementation project(':task-scheduler-store-jdbc')
+    implementation project(':task-scheduler-jackson')
+    implementation libs.spring.boot.starter.jdbc
+    runtimeOnly libs.postgresql
+
+    testImplementation platform(libs.spring.boot.bom)
+    testImplementation libs.spring.boot.starter.test
+}

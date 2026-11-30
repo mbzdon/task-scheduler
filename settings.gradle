@@ -1,0 +1,8 @@
+rootProject.name = 'task-scheduler'
+
+include 'task-scheduler-core'
+include 'task-scheduler-store-memory'
+include 'task-scheduler-store-jdbc'
+include 'task-scheduler-jackson'
+include 'task-scheduler-spring-boot-starter'
+include 'example'

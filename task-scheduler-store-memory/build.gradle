@@ -1,0 +1,9 @@
+plugins {
+    id 'task-scheduler.java-conventions'
+}
+
+description = 'TaskStore w pamięci.'
+
+dependencies {
+    api project(':task-scheduler-core')
+}

@@ -1,0 +1,2 @@
+// Konfiguracja wspólna jest w buildSrc (task-scheduler.java-conventions).
+// Wersje zależności: gradle/libs.versions.toml

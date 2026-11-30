@@ -1,0 +1,20 @@
+plugins {
+    id 'task-scheduler.java-conventions'
+}
+
+description = 'Spring Boot starter.'
+
+dependencies {
+    api project(':task-scheduler-core')
+    compileOnly project(':task-scheduler-store-jdbc')
+    compileOnly project(':task-scheduler-jackson')
+
+    implementation platform(libs.spring.boot.bom)
+    implementation libs.spring.boot.autoconfigure
+    annotationProcessor platform(libs.spring.boot.bom)
+    annotationProcessor libs.spring.boot.configuration.processor
+
+    testImplementation platform(libs.spring.boot.bom)
+    testImplementation libs.spring.boot.starter.test
+    testImplementation project(':task-scheduler-store-memory')
+}

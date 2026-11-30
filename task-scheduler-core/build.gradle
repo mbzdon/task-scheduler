@@ -1,0 +1,5 @@
+plugins {
+    id 'task-scheduler.java-conventions'
+}
+
+description = 'Rdzeń biblioteki - bez zależności zewnętrznych.'

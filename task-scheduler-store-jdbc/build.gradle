@@ -1,0 +1,14 @@
+plugins {
+    id 'task-scheduler.java-conventions'
+}
+
+description = 'TaskStore oparty o JDBC.'
+
+dependencies {
+    api project(':task-scheduler-core')
+
+    testImplementation libs.testcontainers.junit
+    testImplementation libs.testcontainers.postgresql
+    testRuntimeOnly libs.postgresql
+    testRuntimeOnly libs.h2
+}
